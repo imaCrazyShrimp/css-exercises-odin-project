@@ -40,12 +40,9 @@ body {
   flex: 1;
 }
 
-.cards-top, .cards-bottom {
-  display: flex;
-}
-
 .cards {
-  flex-direction: column;
+  display: flex;
+  flex-wrap: wrap;
 }
 
 .sidebar {
