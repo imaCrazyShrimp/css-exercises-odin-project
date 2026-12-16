@@ -48,3 +48,9 @@ body {
 .sidebar {
   flex-shrink: 0;
 }
+
+.card {
+   width: 200px;
+   height: 200px;
+   padding: 24px;
+}
