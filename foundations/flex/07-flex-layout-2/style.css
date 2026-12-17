@@ -48,7 +48,9 @@ body {
 }
 
 .sidebar {
+  flex-basis: 300px;
   flex-shrink: 0;
+  padding: 16px;
 }
 
 .card {
@@ -64,4 +66,19 @@ body {
   font-size: 32px;
   font-weight: 900;
   padding-left: 1rem;
+}
+
+ul {
+  margin: 0px;
+  padding: 0px;
+  list-style-type: none;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+a {
+  text-decoration: none;
+  color: white;
+  font-size: 24px;
 }
